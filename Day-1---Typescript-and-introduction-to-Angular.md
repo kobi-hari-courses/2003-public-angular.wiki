@@ -4,7 +4,7 @@
 | --- | --- |
 | [hello-js](https://github.com/kobi2294/Course-032020-Public-Angular/tree/master/Day%2001/hello-js) | Introduction to some javascript gotchas | 
 | [hello-ts](https://github.com/kobi2294/Course-032020-Public-Angular/tree/master/Day%2001/hello-ts) | Introduction to working with node js and typescript |
-| [ex1-market] | https://github.com/kobi2294/Course-032020-Public-Angular/tree/master/Day%2001/ex1-market) | Solution for exercise 1 in Typescript |
+| [ex1-market](https://github.com/kobi2294/Course-032020-Public-Angular/tree/master/Day%2001/ex1-market) | Solution for exercise 1 in Typescript |
 | [hello-angular](https://github.com/kobi2294/Course-032020-Public-Angular/tree/master/Day%2001/hello-angular) | An angular app demonstrating basic MVVM |
 
 
