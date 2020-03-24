@@ -4,7 +4,7 @@
 | --- | --- |
 | [hello-js](https://github.com/kobi2294/Course-032020-Public-Angular/tree/master/Day%2001/hello-js) | Introduction to some javascript gotchas | 
 | [hello-ts](https://github.com/kobi2294/Course-032020-Public-Angular/tree/master/Day%2001/hello-ts) | Introduction to working with node js and typescript |
-| [ex1-market]https://github.com/kobi2294/Course-032020-Public-Angular/tree/master/Day%2001/ex1-market) | Solution for exercise 1 in Typescript |
+| [ex1-market] | https://github.com/kobi2294/Course-032020-Public-Angular/tree/master/Day%2001/ex1-market) | Solution for exercise 1 in Typescript |
 | [hello-angular](https://github.com/kobi2294/Course-032020-Public-Angular/tree/master/Day%2001/hello-angular) | An angular app demonstrating basic MVVM |
 
 
@@ -52,7 +52,7 @@
     * Bind the html to the component instance members
     
 ### Introduction to angular binding
-* We created the [Hello Angular app](https://github.com/kobi2294/Mataf/tree/master/Day%2002/hello-angular).
+* We created the angular search
 * We have seen how to "think MVVM" - describing the logic of our application in the view model and then writing the view and binding it to the view model.
 * We have created a search application view model the performs search of a keyword
 * We have seen `*ngIf` and `*ngFor` and understood what are structural directives and how they work
